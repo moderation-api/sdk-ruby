@@ -27,3 +27,6 @@ custom = ReasonCodeEnum.deserialize("custom_value")
 | `RULE_FALLBACK`      | rule_fallback        |
 | `CLIENT_OVERRIDE`    | client_override      |
 | `CASEBOOK_MATCH`     | casebook_match       |
+| `CAMPAIGN_DRIFT`     | campaign_drift       |
+| `CAMPAIGN_PAUSED`    | campaign_paused      |
+| `BRAND_BLOCK`        | brand_block          |

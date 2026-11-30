@@ -116,11 +116,63 @@ module ModerationApi
           Crystalline::Nilable.new(Crystalline::Boolean.new),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("spreadFrames")}}
         )
+        # `FIRST_MATCH`: the first matching rule, by priority, decides the action. `MOST_RESTRICTIVE`: every matching rule counts, and the strictest action wins.
+        field(
+          :rule_evaluation_mode,
+          Crystalline::Nilable.new(Models::Operations::RuleEvaluationMode),
+          {
+            'format_json': {
+              'letter_case': ::ModerationApi::Utils.field_name("ruleEvaluationMode"),
+              'decoder': ::ModerationApi::Utils.enum_from_string(Models::Operations::RuleEvaluationMode, true)
+            }
+          }
+        )
+        # The action when no rule matches.
+        field(
+          :rule_default_action,
+          Crystalline::Nilable.new(Models::Operations::RuleDefaultAction),
+          {
+            'format_json': {
+              'letter_case': ::ModerationApi::Utils.field_name("ruleDefaultAction"),
+              'decoder': ::ModerationApi::Utils.enum_from_string(Models::Operations::RuleDefaultAction, true)
+            }
+          }
+        )
+        # Whether the severity score decides the action after the custom rules: reject at `severityThresholdBlock`, review at `severityThresholdReview`.
+        field(
+          :severity_triage_enabled,
+          Crystalline::Nilable.new(Crystalline::Boolean.new),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("severityTriageEnabled")}}
+        )
+        # The severity score (0 to 100) at which content goes to review.
+        field(
+          :severity_threshold_review,
+          Crystalline::Nilable.new(::Integer),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("severityThresholdReview")}}
+        )
+        # The severity score (0 to 100) at which content is rejected.
+        field(
+          :severity_threshold_block,
+          Crystalline::Nilable.new(::Integer),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("severityThresholdBlock")}}
+        )
+        # Whether the project's casebook (past moderator decisions on similar content) decides the action on this channel. Needs a plan with the casebook.
+        field(
+          :casebook_rule_enabled,
+          Crystalline::Nilable.new(Crystalline::Boolean.new),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("casebookRuleEnabled")}}
+        )
         # The channel's description.
         field(
           :description,
           Crystalline::Nilable.new(::String),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("description")}}
+        )
+        # Where the casebook rule runs: the number of custom rules that run before it. Null runs it after all custom rules, just before severity triage.
+        field(
+          :casebook_rule_position,
+          Crystalline::Nilable.new(::Integer),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("casebookRulePosition")}}
         )
 
         sig {
@@ -140,7 +192,14 @@ module ModerationApi
             frame_capture_interval: T.nilable(::Float),
             max_frames_per_video: T.nilable(::Integer),
             spread_frames: T.nilable(T::Boolean),
-            description: T.nilable(::String)
+            rule_evaluation_mode: T.nilable(Models::Operations::RuleEvaluationMode),
+            rule_default_action: T.nilable(Models::Operations::RuleDefaultAction),
+            severity_triage_enabled: T.nilable(T::Boolean),
+            severity_threshold_review: T.nilable(::Integer),
+            severity_threshold_block: T.nilable(::Integer),
+            casebook_rule_enabled: T.nilable(T::Boolean),
+            description: T.nilable(::String),
+            casebook_rule_position: T.nilable(::Integer)
           )
             .void
         }
@@ -160,7 +219,14 @@ module ModerationApi
           frame_capture_interval: nil,
           max_frames_per_video: nil,
           spread_frames: nil,
-          description: nil
+          rule_evaluation_mode: nil,
+          rule_default_action: nil,
+          severity_triage_enabled: nil,
+          severity_threshold_review: nil,
+          severity_threshold_block: nil,
+          casebook_rule_enabled: nil,
+          description: nil,
+          casebook_rule_position: nil
         )
           @name = name
           @key = key
@@ -177,7 +243,14 @@ module ModerationApi
           @frame_capture_interval = frame_capture_interval
           @max_frames_per_video = max_frames_per_video
           @spread_frames = spread_frames
+          @rule_evaluation_mode = rule_evaluation_mode
+          @rule_default_action = rule_default_action
+          @severity_triage_enabled = severity_triage_enabled
+          @severity_threshold_review = severity_threshold_review
+          @severity_threshold_block = severity_threshold_block
+          @casebook_rule_enabled = casebook_rule_enabled
           @description = description
+          @casebook_rule_position = casebook_rule_position
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -198,7 +271,14 @@ module ModerationApi
           return false unless @frame_capture_interval == other.frame_capture_interval
           return false unless @max_frames_per_video == other.max_frames_per_video
           return false unless @spread_frames == other.spread_frames
+          return false unless @rule_evaluation_mode == other.rule_evaluation_mode
+          return false unless @rule_default_action == other.rule_default_action
+          return false unless @severity_triage_enabled == other.severity_triage_enabled
+          return false unless @severity_threshold_review == other.severity_threshold_review
+          return false unless @severity_threshold_block == other.severity_threshold_block
+          return false unless @casebook_rule_enabled == other.casebook_rule_enabled
           return false unless @description == other.description
+          return false unless @casebook_rule_position == other.casebook_rule_position
           true
         end
       end

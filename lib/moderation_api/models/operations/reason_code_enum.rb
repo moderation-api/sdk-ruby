@@ -21,6 +21,9 @@ module ModerationApi
           RULE_FALLBACK = new("rule_fallback")
           CLIENT_OVERRIDE = new("client_override")
           CASEBOOK_MATCH = new("casebook_match")
+          CAMPAIGN_DRIFT = new("campaign_drift")
+          CAMPAIGN_PAUSED = new("campaign_paused")
+          BRAND_BLOCK = new("brand_block")
         end
 
         open!

@@ -1,0 +1,8 @@
+# UpdateChannelWordlistsRequestBody
+
+
+## Fields
+
+| Field                                                                                                                      | Type                                                                                                                       | Required                                                                                                                   | Description                                                                                                                |
+| -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `wordlists`                                                                                                                | T::Array<[Models::Operations::Wordlist](../../models/operations/wordlist.md)>                                              | :heavy_check_mark:                                                                                                         | The wordlists to change. Wordlists you leave out keep their state. All changes are saved together, or none when one fails. |

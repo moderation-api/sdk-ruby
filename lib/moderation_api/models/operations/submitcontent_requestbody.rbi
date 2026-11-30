@@ -54,6 +54,12 @@ class ModerationApi::Models::Operations::SubmitContentRequestBody
   def metadata=(str_)
   end
 
+  def campaign
+  end
+
+  def campaign=(str_)
+  end
+
   def client_action
   end
 

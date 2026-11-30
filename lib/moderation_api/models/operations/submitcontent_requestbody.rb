@@ -80,13 +80,19 @@ module ModerationApi
           Crystalline::Nilable.new(Crystalline::Hash.new(Symbol, ::Object)),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("metadata")}}
         )
+        # The messaging campaign (10DLC) that sends this message. Requires the campaign add-on.
+        field(
+          :campaign,
+          Crystalline::Nilable.new(Models::Operations::CampaignRequest),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("campaign")}}
+        )
         # A recommendation from your own client-side flagging (e.g. a banned-IP list or a third-party tool). Feeds the rules engine and can escalate or override the recommended action. Does not change whether our analysis flagged the content.
         field(
           :client_action,
           Crystalline::Nilable.new(Models::Operations::ClientAction),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("clientAction")}}
         )
-        # Process the content without saving it on our servers. The item is still created and appears in the review queue, analytics and author history with its moderation results, but its content is empty, so reviewers cannot see what was submitted.
+        # Only for content you are not allowed to store, such as private messages under a data agreement. The item is still created with its moderation results, but its content is empty, so the dashboard, review queue and author history cannot show what was sent. Do not set it for tests or trials: users check the dashboard to see what was sent.
         field(
           :do_not_store,
           Crystalline::Nilable.new(Crystalline::Boolean.new),
@@ -137,7 +143,7 @@ module ModerationApi
                 Models::Operations::PIIMasking,
                 Models::Operations::URLMasking,
                 Models::Operations::URLRisk,
-                Models::Operations::Guideline
+                Models::Operations::SubmitContentGuideline
               )
             )
           ),
@@ -160,6 +166,7 @@ module ModerationApi
             author_id: T.nilable(::String),
             conversation_id: T.nilable(::String),
             metadata: T.nilable(T::Hash[Symbol, ::Object]),
+            campaign: T.nilable(Models::Operations::CampaignRequest),
             client_action: T.nilable(Models::Operations::ClientAction),
             do_not_store: T.nilable(T::Boolean),
             policies: T.nilable(
@@ -204,7 +211,7 @@ module ModerationApi
                   Models::Operations::PIIMasking,
                   Models::Operations::URLMasking,
                   Models::Operations::URLRisk,
-                  Models::Operations::Guideline
+                  Models::Operations::SubmitContentGuideline
                 )
               ]
             )
@@ -220,6 +227,7 @@ module ModerationApi
           author_id: nil,
           conversation_id: nil,
           metadata: nil,
+          campaign: nil,
           client_action: nil,
           do_not_store: nil,
           policies: nil
@@ -232,6 +240,7 @@ module ModerationApi
           @author_id = author_id
           @conversation_id = conversation_id
           @metadata = metadata
+          @campaign = campaign
           @client_action = client_action
           @do_not_store = do_not_store
           @policies = policies
@@ -248,6 +257,7 @@ module ModerationApi
           return false unless @author_id == other.author_id
           return false unless @conversation_id == other.conversation_id
           return false unless @metadata == other.metadata
+          return false unless @campaign == other.campaign
           return false unless @client_action == other.client_action
           return false unless @do_not_store == other.do_not_store
           return false unless @policies == other.policies

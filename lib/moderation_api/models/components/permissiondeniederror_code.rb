@@ -12,6 +12,7 @@ module ModerationApi
       # - `account_disabled`: The organization account is disabled.
       # - `quota_exceeded`: The organization has used all API requests on its plan.
       # - `plan_feature_unavailable`: The current plan does not include this feature.
+      # - `campaigns_not_enabled`: The campaign add-on is switched off for the project.
       # - `plan_limit_exceeded`: The request goes over a limit of the current plan.
       # - `organization_key_required`: This endpoint needs an organization API key, but a project key was used.
       # - `missing_key_permission`: The organization key does not have the permission this endpoint needs.
@@ -23,6 +24,7 @@ module ModerationApi
           ACCOUNT_DISABLED = new("account_disabled")
           QUOTA_EXCEEDED = new("quota_exceeded")
           PLAN_FEATURE_UNAVAILABLE = new("plan_feature_unavailable")
+          CAMPAIGNS_NOT_ENABLED = new("campaigns_not_enabled")
           PLAN_LIMIT_EXCEEDED = new("plan_limit_exceeded")
           ORGANIZATION_KEY_REQUIRED = new("organization_key_required")
           MISSING_KEY_PERMISSION = new("missing_key_permission")

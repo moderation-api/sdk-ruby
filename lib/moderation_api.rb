@@ -20,6 +20,10 @@ module ModerationApi
   autoload :Projects, "moderation_api/projects"
   autoload :ApiKeys, "moderation_api/apikeys"
   autoload :Channels, "moderation_api/channels"
+  autoload :Policies, "moderation_api/policies"
+  autoload :Guidelines, "moderation_api/guidelines"
+  autoload :Wordlists, "moderation_api/wordlists"
+  autoload :Rules, "moderation_api/rules"
 
   module Models
     autoload :Components, "moderation_api/models/components"

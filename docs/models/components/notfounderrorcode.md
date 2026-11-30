@@ -9,8 +9,11 @@ Exactly what went wrong. Stable; safe to branch on. New codes may be added.
 - `queue_item_not_found`: The queue item does not exist in the project.
 - `wordlist_not_found`: The wordlist does not exist.
 - `webhook_not_found`: The webhook does not exist.
+- `rule_not_found`: The rule does not exist.
 - `project_not_found`: The project does not exist.
 - `channel_not_found`: The channel does not exist.
+- `campaign_not_found`: The campaign does not exist.
+- `brand_not_found`: The brand does not exist.
 
 ## Example Usage
 
@@ -35,5 +38,8 @@ custom = NotFoundErrorCode.deserialize("custom_value")
 | `QUEUE_ITEM_NOT_FOUND` | queue_item_not_found   |
 | `WORDLIST_NOT_FOUND`   | wordlist_not_found     |
 | `WEBHOOK_NOT_FOUND`    | webhook_not_found      |
+| `RULE_NOT_FOUND`       | rule_not_found         |
 | `PROJECT_NOT_FOUND`    | project_not_found      |
 | `CHANNEL_NOT_FOUND`    | channel_not_found      |
+| `CAMPAIGN_NOT_FOUND`   | campaign_not_found     |
+| `BRAND_NOT_FOUND`      | brand_not_found        |

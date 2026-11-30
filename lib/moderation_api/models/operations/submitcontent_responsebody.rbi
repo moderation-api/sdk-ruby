@@ -59,4 +59,10 @@ class ModerationApi::Models::Operations::SubmitContentResponseBody
 
   def errors=(str_)
   end
+
+  def campaign
+  end
+
+  def campaign=(str_)
+  end
 end

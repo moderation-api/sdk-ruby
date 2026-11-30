@@ -17,10 +17,19 @@ module ModerationApi
 
   class Channels
     extend T::Sig
+    attr_accessor :policies, :guidelines, :wordlists
 
     sig { params(sdk_config: SDKConfiguration).void }
     def initialize(sdk_config)
       @sdk_configuration = sdk_config
+      init_sdks
+    end
+
+    sig { void }
+    def init_sdks
+      @policies = ::ModerationApi::Policies.new(@sdk_configuration)
+      @guidelines = ::ModerationApi::Guidelines.new(@sdk_configuration)
+      @wordlists = ::ModerationApi::Wordlists.new(@sdk_configuration)
     end
 
     sig { params(base_url: String, url_variables: T.nilable(T::Hash[Symbol, T.any(String, T::Enum)])).returns(String) }

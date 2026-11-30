@@ -96,9 +96,51 @@ class ModerationApi::Models::Operations::UpdateChannelRequestBody
   def spread_frames=(str_)
   end
 
+  def rule_evaluation_mode
+  end
+
+  def rule_evaluation_mode=(str_)
+  end
+
+  def rule_default_action
+  end
+
+  def rule_default_action=(str_)
+  end
+
+  def severity_triage_enabled
+  end
+
+  def severity_triage_enabled=(str_)
+  end
+
+  def severity_threshold_review
+  end
+
+  def severity_threshold_review=(str_)
+  end
+
+  def severity_threshold_block
+  end
+
+  def severity_threshold_block=(str_)
+  end
+
+  def casebook_rule_enabled
+  end
+
+  def casebook_rule_enabled=(str_)
+  end
+
   def description
   end
 
   def description=(str_)
+  end
+
+  def casebook_rule_position
+  end
+
+  def casebook_rule_position=(str_)
   end
 end

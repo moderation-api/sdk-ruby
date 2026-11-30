@@ -94,7 +94,7 @@ module ModerationApi
         # The rules that settled flagged requests without review, largest first. The 5 largest have their own entry. The casebook is one of the rules.
         field(
           :rules,
-          Crystalline::Array.new(Models::Operations::Rule),
+          Crystalline::Array.new(Models::Operations::GetAnalyticsAutomationRule),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("rules"), required: true}}
         )
         # The channel the numbers are for. Null when they are for all channels.
@@ -123,7 +123,7 @@ module ModerationApi
             reviews_resolved_without_decision: ::Integer,
             reviews_unresolved: ::Integer,
             casebook_overrulings: ::Integer,
-            rules: T::Array[Models::Operations::Rule],
+            rules: T::Array[Models::Operations::GetAnalyticsAutomationRule],
             channel_id: T.nilable(::String),
             automation_rate: T.nilable(::Float)
           )

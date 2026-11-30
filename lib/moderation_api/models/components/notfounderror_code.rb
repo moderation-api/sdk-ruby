@@ -15,8 +15,11 @@ module ModerationApi
       # - `queue_item_not_found`: The queue item does not exist in the project.
       # - `wordlist_not_found`: The wordlist does not exist.
       # - `webhook_not_found`: The webhook does not exist.
+      # - `rule_not_found`: The rule does not exist.
       # - `project_not_found`: The project does not exist.
       # - `channel_not_found`: The channel does not exist.
+      # - `campaign_not_found`: The campaign does not exist.
+      # - `brand_not_found`: The brand does not exist.
       class NotFoundErrorCode
         include ::Crystalline::Enum
         enums do
@@ -27,8 +30,11 @@ module ModerationApi
           QUEUE_ITEM_NOT_FOUND = new("queue_item_not_found")
           WORDLIST_NOT_FOUND = new("wordlist_not_found")
           WEBHOOK_NOT_FOUND = new("webhook_not_found")
+          RULE_NOT_FOUND = new("rule_not_found")
           PROJECT_NOT_FOUND = new("project_not_found")
           CHANNEL_NOT_FOUND = new("channel_not_found")
+          CAMPAIGN_NOT_FOUND = new("campaign_not_found")
+          BRAND_NOT_FOUND = new("brand_not_found")
         end
 
         open!

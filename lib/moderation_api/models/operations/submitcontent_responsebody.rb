@@ -85,6 +85,12 @@ module ModerationApi
           Crystalline::Nilable.new(Crystalline::Array.new(Models::Operations::Error)),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("errors")}}
         )
+        # What the campaign add-on found for this message. Only in the response when the request names a campaign and the add-on is switched on for the project. Null when the campaign is new with this message. Reports what was found; whether it decided the outcome is shown in `recommendation`.
+        field(
+          :campaign,
+          Crystalline::Nilable.new(Models::Operations::CampaignResponse),
+          {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("campaign")}}
+        )
 
         sig {
           params(
@@ -105,7 +111,8 @@ module ModerationApi
             meta: Models::Operations::Meta,
             author: T.nilable(Models::Operations::SubmitContentAuthor),
             casebook: T.nilable(Models::Operations::Casebook),
-            errors: T.nilable(T::Array[Models::Operations::Error])
+            errors: T.nilable(T::Array[Models::Operations::Error]),
+            campaign: T.nilable(Models::Operations::CampaignResponse)
           )
             .void
         }
@@ -118,7 +125,8 @@ module ModerationApi
           meta:,
           author: nil,
           casebook: nil,
-          errors: nil
+          errors: nil,
+          campaign: nil
         )
           @content = content
           @evaluation = evaluation
@@ -129,6 +137,7 @@ module ModerationApi
           @author = author
           @casebook = casebook
           @errors = errors
+          @campaign = campaign
         end
 
         sig { params(other: T.untyped).returns(T::Boolean) }
@@ -143,6 +152,7 @@ module ModerationApi
           return false unless @author == other.author
           return false unless @casebook == other.casebook
           return false unless @errors == other.errors
+          return false unless @campaign == other.campaign
           true
         end
       end

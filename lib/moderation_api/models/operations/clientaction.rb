@@ -14,12 +14,12 @@ module ModerationApi
         # Your recommendation for the content: allow, review, or reject.
         field(
           :action,
-          Models::Operations::ActionRequest,
+          Models::Operations::ClientActionAction,
           {
             'format_json': {
               'letter_case': ::ModerationApi::Utils.field_name("action"),
               required: true,
-              'decoder': ::ModerationApi::Utils.enum_from_string(Models::Operations::ActionRequest, false)
+              'decoder': ::ModerationApi::Utils.enum_from_string(Models::Operations::ClientActionAction, false)
             }
           }
         )
@@ -49,7 +49,7 @@ module ModerationApi
 
         sig {
           params(
-            action: Models::Operations::ActionRequest,
+            action: Models::Operations::ClientActionAction,
             behavior: T.nilable(Models::Operations::Behavior),
             source: T.nilable(::String),
             reason: T.nilable(::String)

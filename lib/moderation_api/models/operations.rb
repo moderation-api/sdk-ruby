@@ -24,7 +24,6 @@ module ModerationApi
       autoload :Extremism, "moderation_api/models/operations/extremism.rb"
       autoload :FaceDetection, "moderation_api/models/operations/face_detection.rb"
       autoload :Gambling, "moderation_api/models/operations/gambling.rb"
-      autoload :Guideline, "moderation_api/models/operations/guideline.rb"
       autoload :Hate, "moderation_api/models/operations/hate.rb"
       autoload :IllegalTrade, "moderation_api/models/operations/illegal_trade.rb"
       autoload :Illicit, "moderation_api/models/operations/illicit.rb"
@@ -65,8 +64,8 @@ module ModerationApi
       autoload :VideoResponse, "moderation_api/models/operations/video_response.rb"
       autoload :Violence, "moderation_api/models/operations/violence.rb"
       autoload :Weapons, "moderation_api/models/operations/weapons.rb"
-      autoload :ActionRequest, "moderation_api/models/operations/action_request.rb"
       autoload :ActionResponse, "moderation_api/models/operations/action_response.rb"
+      autoload :Actual, "moderation_api/models/operations/actual.rb"
       autoload :AddWordlistWordsRequestBody, "moderation_api/models/operations/addwordlistwords_requestbody.rb"
       autoload :AddWordlistWordsResponseBody, "moderation_api/models/operations/addwordlistwords_responsebody.rb"
       autoload :AddWordlistWordsRequest, "moderation_api/models/operations/addwordlistwords_request.rb"
@@ -83,10 +82,17 @@ module ModerationApi
       autoload :BlockAuthorRequest, "moderation_api/models/operations/blockauthor_request.rb"
       autoload :BlockAuthorResponse, "moderation_api/models/operations/blockauthor_response.rb"
       autoload :BrandImpersonation, "moderation_api/models/operations/brand_impersonation.rb"
+      autoload :BrandStatus, "moderation_api/models/operations/brand_status.rb"
       autoload :Bucket, "moderation_api/models/operations/bucket.rb"
+      autoload :CampaignRequest, "moderation_api/models/operations/campaign_request.rb"
+      autoload :CampaignResponse, "moderation_api/models/operations/campaign_response.rb"
+      autoload :CampaignStatus, "moderation_api/models/operations/campaign_status.rb"
       autoload :Casebook, "moderation_api/models/operations/casebook.rb"
       autoload :Channel, "moderation_api/models/operations/channel.rb"
       autoload :ClientAction, "moderation_api/models/operations/clientaction.rb"
+      autoload :ClientActionAction, "moderation_api/models/operations/clientaction_action.rb"
+      autoload :Cluster, "moderation_api/models/operations/cluster.rb"
+      autoload :ClusterStatus, "moderation_api/models/operations/cluster_status.rb"
       autoload :Comparator, "moderation_api/models/operations/comparator.rb"
       autoload :ContentRequest, "moderation_api/models/operations/content_request.rb"
       autoload :ContentResponse, "moderation_api/models/operations/content_response.rb"
@@ -132,6 +138,10 @@ module ModerationApi
       autoload :CreateProjectApiKeyResponse, "moderation_api/models/operations/createprojectapikey_response.rb"
       autoload :CreateProjectRequest, "moderation_api/models/operations/createproject_request.rb"
       autoload :CreateProjectResponse, "moderation_api/models/operations/createproject_response.rb"
+      autoload :CreateRuleRequestBody, "moderation_api/models/operations/createrule_requestbody.rb"
+      autoload :CreateRuleAction, "moderation_api/models/operations/createrule_action.rb"
+      autoload :CreateRuleRequest, "moderation_api/models/operations/createrule_request.rb"
+      autoload :CreateRuleResponse, "moderation_api/models/operations/createrule_response.rb"
       autoload :CreateWebhookRequestBody, "moderation_api/models/operations/createwebhook_requestbody.rb"
       autoload :CreateWebhookResponseBody, "moderation_api/models/operations/createwebhook_responsebody.rb"
       autoload :CreateWebhookEventTypeRequest, "moderation_api/models/operations/createwebhook_eventtype_request.rb"
@@ -161,6 +171,9 @@ module ModerationApi
       autoload :DeleteProjectResponseBody, "moderation_api/models/operations/deleteproject_responsebody.rb"
       autoload :DeleteProjectRequest, "moderation_api/models/operations/deleteproject_request.rb"
       autoload :DeleteProjectResponse, "moderation_api/models/operations/deleteproject_response.rb"
+      autoload :DeleteRuleResponseBody, "moderation_api/models/operations/deleterule_responsebody.rb"
+      autoload :DeleteRuleRequest, "moderation_api/models/operations/deleterule_request.rb"
+      autoload :DeleteRuleResponse, "moderation_api/models/operations/deleterule_response.rb"
       autoload :DeleteWebhookResponseBody, "moderation_api/models/operations/deletewebhook_responsebody.rb"
       autoload :DeleteWebhookRequest, "moderation_api/models/operations/deletewebhook_request.rb"
       autoload :DeleteWebhookResponse, "moderation_api/models/operations/deletewebhook_response.rb"
@@ -177,6 +190,7 @@ module ModerationApi
       autoload :Entities2, "moderation_api/models/operations/entities_2.rb"
       autoload :Error, "moderation_api/models/operations/error.rb"
       autoload :Evaluation, "moderation_api/models/operations/evaluation.rb"
+      autoload :EvaluationMode, "moderation_api/models/operations/evaluationmode.rb"
       autoload :ExecuteActionRequestBody, "moderation_api/models/operations/executeaction_requestbody.rb"
       autoload :ExecuteActionResponseBody, "moderation_api/models/operations/executeaction_responsebody.rb"
       autoload :ExecuteActionRequest, "moderation_api/models/operations/executeaction_request.rb"
@@ -219,6 +233,7 @@ module ModerationApi
       )
       autoload :GetAnalyticsAutomationRequest, "moderation_api/models/operations/getanalyticsautomation_request.rb"
       autoload :GetAnalyticsAutomationResponse, "moderation_api/models/operations/getanalyticsautomation_response.rb"
+      autoload :GetAnalyticsAutomationRule, "moderation_api/models/operations/getanalyticsautomation_rule.rb"
       autoload(
         :GetAnalyticsChannelsResponseBody,
         "moderation_api/models/operations/getanalyticschannels_responsebody.rb"
@@ -272,6 +287,18 @@ module ModerationApi
       autoload :GetAnalyticsVolumesResponse, "moderation_api/models/operations/getanalyticsvolumes_response.rb"
       autoload :GetAuthorRequest, "moderation_api/models/operations/getauthor_request.rb"
       autoload :GetAuthorResponse, "moderation_api/models/operations/getauthor_response.rb"
+      autoload(
+        :GetChannelGuidelinesResponseBody,
+        "moderation_api/models/operations/getchannelguidelines_responsebody.rb"
+      )
+      autoload :GetChannelGuidelinesRequest, "moderation_api/models/operations/getchannelguidelines_request.rb"
+      autoload :GetChannelGuidelinesResponse, "moderation_api/models/operations/getchannelguidelines_response.rb"
+      autoload :GetChannelPoliciesResponseBody, "moderation_api/models/operations/getchannelpolicies_responsebody.rb"
+      autoload :GetChannelPoliciesRequest, "moderation_api/models/operations/getchannelpolicies_request.rb"
+      autoload :GetChannelPoliciesResponse, "moderation_api/models/operations/getchannelpolicies_response.rb"
+      autoload :GetChannelWordlistsResponseBody, "moderation_api/models/operations/getchannelwordlists_responsebody.rb"
+      autoload :GetChannelWordlistsRequest, "moderation_api/models/operations/getchannelwordlists_request.rb"
+      autoload :GetChannelWordlistsResponse, "moderation_api/models/operations/getchannelwordlists_response.rb"
       autoload :GetChannelRequest, "moderation_api/models/operations/getchannel_request.rb"
       autoload :GetChannelResponse, "moderation_api/models/operations/getchannel_response.rb"
       autoload :GetProjectRequest, "moderation_api/models/operations/getproject_request.rb"
@@ -282,6 +309,11 @@ module ModerationApi
       autoload :GetQueueResponseBody, "moderation_api/models/operations/getqueue_responsebody.rb"
       autoload :GetQueueRequest, "moderation_api/models/operations/getqueue_request.rb"
       autoload :GetQueueResponse, "moderation_api/models/operations/getqueue_response.rb"
+      autoload :GetRuleFieldsResponseBody, "moderation_api/models/operations/getrulefields_responsebody.rb"
+      autoload :GetRuleFieldsRequest, "moderation_api/models/operations/getrulefields_request.rb"
+      autoload :GetRuleFieldsResponse, "moderation_api/models/operations/getrulefields_response.rb"
+      autoload :GetRuleRequest, "moderation_api/models/operations/getrule_request.rb"
+      autoload :GetRuleResponse, "moderation_api/models/operations/getrule_response.rb"
       autoload :GetWebhookSecretResponseBody, "moderation_api/models/operations/getwebhooksecret_responsebody.rb"
       autoload :GetWebhookSecretRequest, "moderation_api/models/operations/getwebhooksecret_request.rb"
       autoload :GetWebhookSecretResponse, "moderation_api/models/operations/getwebhooksecret_response.rb"
@@ -331,6 +363,9 @@ module ModerationApi
       autoload :ListQueuesResponseBody, "moderation_api/models/operations/listqueues_responsebody.rb"
       autoload :ListQueuesRequest, "moderation_api/models/operations/listqueues_request.rb"
       autoload :ListQueuesResponse, "moderation_api/models/operations/listqueues_response.rb"
+      autoload :ListRulesResponseBody, "moderation_api/models/operations/listrules_responsebody.rb"
+      autoload :ListRulesRequest, "moderation_api/models/operations/listrules_request.rb"
+      autoload :ListRulesResponse, "moderation_api/models/operations/listrules_response.rb"
       autoload :ListWebhooksResponseBody, "moderation_api/models/operations/listwebhooks_responsebody.rb"
       autoload :ListWebhooksData, "moderation_api/models/operations/listwebhooks_data.rb"
       autoload :ListWebhooksEventType, "moderation_api/models/operations/listwebhooks_eventtype.rb"
@@ -348,7 +383,7 @@ module ModerationApi
       autoload :MetaStatus, "moderation_api/models/operations/meta_status.rb"
       autoload :Method, "moderation_api/models/operations/method.rb"
       autoload :Modified, "moderation_api/models/operations/modified.rb"
-      autoload :PolicyRequest, "moderation_api/models/operations/policy_request.rb"
+      autoload :PolicyId, "moderation_api/models/operations/policyid.rb"
       autoload :PreviousPeriod, "moderation_api/models/operations/previousperiod.rb"
       autoload :ReasonCode, "moderation_api/models/operations/reason_code.rb"
       autoload :ReasonCodeEnum, "moderation_api/models/operations/reason_code_enum.rb"
@@ -368,17 +403,28 @@ module ModerationApi
       autoload :ResolveQueueItemsRequest, "moderation_api/models/operations/resolvequeueitems_request.rb"
       autoload :ResolveQueueItemsResponse, "moderation_api/models/operations/resolvequeueitems_response.rb"
       autoload :ReviewStats, "moderation_api/models/operations/reviewstats.rb"
-      autoload :Rule, "moderation_api/models/operations/rule.rb"
+      autoload :RuleDefaultAction, "moderation_api/models/operations/ruledefaultaction.rb"
+      autoload :RuleEvaluationMode, "moderation_api/models/operations/ruleevaluationmode.rb"
       autoload :Scores, "moderation_api/models/operations/scores.rb"
+      autoload :Signal, "moderation_api/models/operations/signal.rb"
       autoload :SignalsRequest, "moderation_api/models/operations/signals_request.rb"
       autoload :SignalsResponse, "moderation_api/models/operations/signals_response.rb"
+      autoload :SimulateRulesRequestBody, "moderation_api/models/operations/simulaterules_requestbody.rb"
+      autoload :SimulateRulesResponseBody, "moderation_api/models/operations/simulaterules_responsebody.rb"
+      autoload :SimulateRulesAction, "moderation_api/models/operations/simulaterules_action.rb"
+      autoload :SimulateRulesRequest, "moderation_api/models/operations/simulaterules_request.rb"
+      autoload :SimulateRulesResponse, "moderation_api/models/operations/simulaterules_response.rb"
+      autoload :SimulateRulesRule, "moderation_api/models/operations/simulaterules_rule.rb"
+      autoload :Simulated, "moderation_api/models/operations/simulated.rb"
       autoload :Sort, "moderation_api/models/operations/sort.rb"
       autoload :SortBy, "moderation_api/models/operations/sortby.rb"
       autoload :SortDirection, "moderation_api/models/operations/sortdirection.rb"
       autoload :Source, "moderation_api/models/operations/source.rb"
+      autoload :SubmitContentGuideline, "moderation_api/models/operations/submitcontent_guideline.rb"
       autoload :SubmitContentRequestBody, "moderation_api/models/operations/submitcontent_requestbody.rb"
       autoload :SubmitContentResponseBody, "moderation_api/models/operations/submitcontent_responsebody.rb"
       autoload :SubmitContentAuthor, "moderation_api/models/operations/submitcontent_author.rb"
+      autoload :SubmitContentPolicyRequest, "moderation_api/models/operations/submitcontent_policy_request.rb"
       autoload :SubmitContentPolicyResponse, "moderation_api/models/operations/submitcontent_policy_response.rb"
       autoload :SubmitContentRequest, "moderation_api/models/operations/submitcontent_request.rb"
       autoload :SubmitContentResponse, "moderation_api/models/operations/submitcontent_response.rb"
@@ -386,6 +432,7 @@ module ModerationApi
       autoload :SuspendAuthorResponseBody, "moderation_api/models/operations/suspendauthor_responsebody.rb"
       autoload :SuspendAuthorRequest, "moderation_api/models/operations/suspendauthor_request.rb"
       autoload :SuspendAuthorResponse, "moderation_api/models/operations/suspendauthor_response.rb"
+      autoload :TimeRange, "moderation_api/models/operations/timerange.rb"
       autoload :TopReviewer, "moderation_api/models/operations/topreviewer.rb"
       autoload :Topic, "moderation_api/models/operations/topic.rb"
       autoload :Totals, "moderation_api/models/operations/totals.rb"
@@ -428,6 +475,42 @@ module ModerationApi
       autoload :UpdateAuthorMetadata, "moderation_api/models/operations/updateauthor_metadata.rb"
       autoload :UpdateAuthorRequest, "moderation_api/models/operations/updateauthor_request.rb"
       autoload :UpdateAuthorResponse, "moderation_api/models/operations/updateauthor_response.rb"
+      autoload(
+        :UpdateChannelGuidelinesRequestBody,
+        "moderation_api/models/operations/updatechannelguidelines_requestbody.rb"
+      )
+      autoload(
+        :UpdateChannelGuidelinesResponseBody,
+        "moderation_api/models/operations/updatechannelguidelines_responsebody.rb"
+      )
+      autoload(
+        :UpdateChannelGuidelinesGuideline,
+        "moderation_api/models/operations/updatechannelguidelines_guideline.rb"
+      )
+      autoload :UpdateChannelGuidelinesRequest, "moderation_api/models/operations/updatechannelguidelines_request.rb"
+      autoload :UpdateChannelGuidelinesResponse, "moderation_api/models/operations/updatechannelguidelines_response.rb"
+      autoload(
+        :UpdateChannelPoliciesRequestBody,
+        "moderation_api/models/operations/updatechannelpolicies_requestbody.rb"
+      )
+      autoload(
+        :UpdateChannelPoliciesResponseBody,
+        "moderation_api/models/operations/updatechannelpolicies_responsebody.rb"
+      )
+      autoload :UpdateChannelPoliciesPolicy, "moderation_api/models/operations/updatechannelpolicies_policy.rb"
+      autoload :UpdateChannelPoliciesRequest, "moderation_api/models/operations/updatechannelpolicies_request.rb"
+      autoload :UpdateChannelPoliciesResponse, "moderation_api/models/operations/updatechannelpolicies_response.rb"
+      autoload(
+        :UpdateChannelWordlistsRequestBody,
+        "moderation_api/models/operations/updatechannelwordlists_requestbody.rb"
+      )
+      autoload(
+        :UpdateChannelWordlistsResponseBody,
+        "moderation_api/models/operations/updatechannelwordlists_responsebody.rb"
+      )
+      autoload :UpdateChannelWordlistsRequest, "moderation_api/models/operations/updatechannelwordlists_request.rb"
+      autoload :UpdateChannelWordlistsResponse, "moderation_api/models/operations/updatechannelwordlists_response.rb"
+      autoload :UpdateChannelWordlistsType, "moderation_api/models/operations/updatechannelwordlists_type.rb"
       autoload :UpdateChannelRequestBody, "moderation_api/models/operations/updatechannel_requestbody.rb"
       autoload :UpdateChannelContentType, "moderation_api/models/operations/updatechannel_contenttype.rb"
       autoload :UpdateChannelRequest, "moderation_api/models/operations/updatechannel_request.rb"
@@ -435,6 +518,10 @@ module ModerationApi
       autoload :UpdateProjectRequestBody, "moderation_api/models/operations/updateproject_requestbody.rb"
       autoload :UpdateProjectRequest, "moderation_api/models/operations/updateproject_request.rb"
       autoload :UpdateProjectResponse, "moderation_api/models/operations/updateproject_response.rb"
+      autoload :UpdateRuleRequestBody, "moderation_api/models/operations/updaterule_requestbody.rb"
+      autoload :UpdateRuleAction, "moderation_api/models/operations/updaterule_action.rb"
+      autoload :UpdateRuleRequest, "moderation_api/models/operations/updaterule_request.rb"
+      autoload :UpdateRuleResponse, "moderation_api/models/operations/updaterule_response.rb"
       autoload :UpdateWebhookRequestBody, "moderation_api/models/operations/updatewebhook_requestbody.rb"
       autoload :UpdateWebhookResponseBody, "moderation_api/models/operations/updatewebhook_responsebody.rb"
       autoload :UpdateWebhookEventTypeRequest, "moderation_api/models/operations/updatewebhook_eventtype_request.rb"
@@ -446,9 +533,16 @@ module ModerationApi
       autoload :UpdateWordlistResponseBody, "moderation_api/models/operations/updatewordlist_responsebody.rb"
       autoload :UpdateWordlistRequest, "moderation_api/models/operations/updatewordlist_request.rb"
       autoload :UpdateWordlistResponse, "moderation_api/models/operations/updatewordlist_response.rb"
+      autoload(
+        :UpgradeChannelPolicyResponseBody,
+        "moderation_api/models/operations/upgradechannelpolicy_responsebody.rb"
+      )
+      autoload :UpgradeChannelPolicyRequest, "moderation_api/models/operations/upgradechannelpolicy_request.rb"
+      autoload :UpgradeChannelPolicyResponse, "moderation_api/models/operations/upgradechannelpolicy_response.rb"
       autoload :Value, "moderation_api/models/operations/value.rb"
       autoload :Verdict, "moderation_api/models/operations/verdict.rb"
       autoload :Volume, "moderation_api/models/operations/volume.rb"
+      autoload :Wordlist, "moderation_api/models/operations/wordlist.rb"
     end
   end
 end

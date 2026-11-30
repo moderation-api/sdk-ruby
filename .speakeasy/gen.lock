@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: a78f35a2-6d8d-4b9f-8962-89b8103f2924
 management:
-  docChecksum: 44e03b2ba8e1cfb8a7b1a43f77e7e69a
+  docChecksum: 121c8c51b4e68a0741a2032b8a97c8a7
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 3.5.0
-  configChecksum: ce2c622cc19dc09d2d1f3762fa7ed26e
+  releaseVersion: 3.6.0
+  configChecksum: 604177bbfddb4b031ca82d080a5d187f
   repoURL: https://github.com/moderation-api/sdk-ruby
   installationURL: https://github.com/moderation-api/sdk-ruby
   published: true
@@ -38,7 +38,7 @@ trackedFiles:
   Gemfile:
     last_write_checksum: sha1:8c1b6fa9505f61abd0fb6741f8094e9655a55495
   Gemfile.lock:
-    last_write_checksum: sha1:bc90cde5e7816f72d047b535d2b1751f85f94d74
+    last_write_checksum: sha1:10488a4dd4cde552ba70f18223c6ead6a15d2e1a
   Rakefile:
     last_write_checksum: sha1:c572639efdae8c7b24141ee5c02d8f009e101ed8
   USAGE.md:
@@ -346,9 +346,9 @@ trackedFiles:
   docs/models/operations/createruleresponse.md:
     last_write_checksum: sha1:ff2b8c5bdb951f5db9e552b90017cc55aa9326c5
   docs/models/operations/createwebhookeventtyperequest.md:
-    last_write_checksum: sha1:ea3a7caa5e9610138767ecf90cc440403b3be658
+    last_write_checksum: sha1:de791ceccd08396b80670afa2a83710bab372d5f
   docs/models/operations/createwebhookeventtyperesponse.md:
-    last_write_checksum: sha1:cf1f757089382bdf87d90a21d43f96885b6b140c
+    last_write_checksum: sha1:e089e064378aaf952a886ce2ce36a7c40846dea2
   docs/models/operations/createwebhookpayloadversion.md:
     last_write_checksum: sha1:aae6bb9390f85bbafb6196605c4cf558923a59ac
   docs/models/operations/createwebhookrequest.md:
@@ -608,7 +608,7 @@ trackedFiles:
   docs/models/operations/getruleresponse.md:
     last_write_checksum: sha1:1eff3e401d3437e6e2e5e778730afe5262a9930c
   docs/models/operations/getwebhookeventtype.md:
-    last_write_checksum: sha1:651bd2ffd7aba97f1053ec9f6acbd85897ae845f
+    last_write_checksum: sha1:04a1e091a5cfaba922c0d381ad91ff4af458c8b4
   docs/models/operations/getwebhookpayloadversion.md:
     last_write_checksum: sha1:6c6876d8f42cc44b92f79164bbbcbbd26121669a
   docs/models/operations/getwebhookrequest.md:
@@ -718,7 +718,7 @@ trackedFiles:
   docs/models/operations/listwebhooksdata.md:
     last_write_checksum: sha1:302c2a7f955a8bb0ad5a7620c2908d5387d52c54
   docs/models/operations/listwebhookseventtype.md:
-    last_write_checksum: sha1:a56ff87bf9d70b298c6092adc60722f3614de667
+    last_write_checksum: sha1:49d1be9fd1d8e96784bfa76ca0be2ba039bd937c
   docs/models/operations/listwebhookspayloadversion.md:
     last_write_checksum: sha1:7a0d6ff7cf56f1bffaf77661e74b5b7faa96773c
   docs/models/operations/listwebhooksrequest.md:
@@ -1008,9 +1008,9 @@ trackedFiles:
   docs/models/operations/updateruleresponse.md:
     last_write_checksum: sha1:cde2e2fcb748eeb41047941d35a6c8c5bc9afb3f
   docs/models/operations/updatewebhookeventtyperequest.md:
-    last_write_checksum: sha1:2a5eb0755f714a4dbe33d9b8ac74a486e86545ab
+    last_write_checksum: sha1:819cca4c863d80a54655bcccf090c37838ba49ed
   docs/models/operations/updatewebhookeventtyperesponse.md:
-    last_write_checksum: sha1:61ba1eb92292b7de20d960bf3640114420deaa77
+    last_write_checksum: sha1:39f15654f7ee036b3e21eff09bee221a180b387b
   docs/models/operations/updatewebhookpayloadversion.md:
     last_write_checksum: sha1:0e7216f64eb36beaf459a533edc2f454cb55c910
   docs/models/operations/updatewebhookrequest.md:
@@ -1744,11 +1744,11 @@ trackedFiles:
   lib/moderation_api/models/operations/createrule_response.rbi:
     last_write_checksum: sha1:e7b16d977a44d86785d90433bcac93107c754d98
   lib/moderation_api/models/operations/createwebhook_eventtype_request.rb:
-    last_write_checksum: sha1:0643416d09f87ef794d21c67f530ac7bc792f00c
+    last_write_checksum: sha1:6caec895d3406a191797a85a6f2bbe13dd42b82a
   lib/moderation_api/models/operations/createwebhook_eventtype_request.rbi:
     last_write_checksum: sha1:7921673f1c1d9c8cadeb772897e09977a872ee8b
   lib/moderation_api/models/operations/createwebhook_eventtype_response.rb:
-    last_write_checksum: sha1:3c14a8cd1c9bacaf507974b31a6768e0033b28ee
+    last_write_checksum: sha1:0d4320acf07b1579515cb97816268011fbebbce2
   lib/moderation_api/models/operations/createwebhook_eventtype_response.rbi:
     last_write_checksum: sha1:56ca3b2cf8be519f6d9478df11e069a0ccf825bd
   lib/moderation_api/models/operations/createwebhook_payloadversion.rb:
@@ -2268,7 +2268,7 @@ trackedFiles:
   lib/moderation_api/models/operations/getrulefields_responsebody.rbi:
     last_write_checksum: sha1:b197b3a637aa41e12838f7fb54cd8307f26a241f
   lib/moderation_api/models/operations/getwebhook_eventtype.rb:
-    last_write_checksum: sha1:ebd229aaab7bcc520b3ee229384d15d62d17c10d
+    last_write_checksum: sha1:4bf3daa7f2a49aad33f548b1c86e6af03e7e953b
   lib/moderation_api/models/operations/getwebhook_eventtype.rbi:
     last_write_checksum: sha1:adf2daab018df749e54f0e9565e1ad9b3cae1134
   lib/moderation_api/models/operations/getwebhook_payloadversion.rb:
@@ -2488,7 +2488,7 @@ trackedFiles:
   lib/moderation_api/models/operations/listwebhooks_data.rbi:
     last_write_checksum: sha1:cbe1219a63dd21e8d55d8cd39e65203ece651875
   lib/moderation_api/models/operations/listwebhooks_eventtype.rb:
-    last_write_checksum: sha1:c07f1ff0320b2e927c3343491d3d77d51d7fd715
+    last_write_checksum: sha1:2c2258b7fa347abceb9d5de57d6df044567bee15
   lib/moderation_api/models/operations/listwebhooks_eventtype.rbi:
     last_write_checksum: sha1:fbdc0749bd8c67c937c862a46cad6b8633359537
   lib/moderation_api/models/operations/listwebhooks_payloadversion.rb:
@@ -3068,11 +3068,11 @@ trackedFiles:
   lib/moderation_api/models/operations/updaterule_response.rbi:
     last_write_checksum: sha1:0b236945b05bd7272d24273a54c829c6cf4e7147
   lib/moderation_api/models/operations/updatewebhook_eventtype_request.rb:
-    last_write_checksum: sha1:1ad9fcd93d63a4ab56caac6694aa2a58ad78e82a
+    last_write_checksum: sha1:c36cd71cd20e2e6627b69da6f3354eef3f0eafa1
   lib/moderation_api/models/operations/updatewebhook_eventtype_request.rbi:
     last_write_checksum: sha1:5c0f66e2726f6bcb5725510fb0834c51e9c5cf89
   lib/moderation_api/models/operations/updatewebhook_eventtype_response.rb:
-    last_write_checksum: sha1:8cb4c7fe3ee8b7eaf49bee1d4b854a8c19e994a8
+    last_write_checksum: sha1:d45cbda9f6a03944f278f167c64cbc9fd963a8fd
   lib/moderation_api/models/operations/updatewebhook_eventtype_response.rbi:
     last_write_checksum: sha1:91b3e72d9dd5cdd6572b2bb282fa0d3d469df3f8
   lib/moderation_api/models/operations/updatewebhook_payloadversion.rb:
@@ -3178,7 +3178,7 @@ trackedFiles:
   lib/moderation_api/sdk_hooks/types.rb:
     last_write_checksum: sha1:4c965332c50ba795946cf8df50a6202e89db0a45
   lib/moderation_api/sdkconfiguration.rb:
-    last_write_checksum: sha1:04ebeab88831fe74ff107e603042be7f78f9e187
+    last_write_checksum: sha1:207026c3f6239b7e10c5d79c4e68bcd4cb462a2e
   lib/moderation_api/sdkconfiguration.rbi:
     last_write_checksum: sha1:0ff7c53716ae2b6668c84ad4f83b9a8697482c33
   lib/moderation_api/utils/forms.rb:
@@ -3208,7 +3208,7 @@ trackedFiles:
   lib/moderation_api/words.rb:
     last_write_checksum: sha1:1caff3b1db9983d6cd6d76e0f90d47a39e376842
   moderation_api.gemspec:
-    last_write_checksum: sha1:88f1fb881b71f1fd2642e55c3866572e548d41a8
+    last_write_checksum: sha1:9fba2c4946da5e4180b0c2c0d7eda898b084d5a1
   sorbet/config:
     last_write_checksum: sha1:d02b32628dad70edc5929a9b9801d5e2dca15d40
   sorbet/rbi/annotations/.gitattributes:

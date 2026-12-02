@@ -30,7 +30,9 @@ module ModerationApi
       :wordlist,
       :projects,
       :channels,
-      :rules
+      :rules,
+      :campaigns,
+      :brands
     )
 
     # Instantiates the SDK, configuring it with the provided parameters.
@@ -116,6 +118,8 @@ module ModerationApi
       @projects = Projects.new(@sdk_configuration)
       @channels = Channels.new(@sdk_configuration)
       @rules = Rules.new(@sdk_configuration)
+      @campaigns = Campaigns.new(@sdk_configuration)
+      @brands = Brands.new(@sdk_configuration)
     end
 
     sig { params(base_url: String, url_variables: T.nilable(T::Hash[Symbol, T.any(String, T::Enum)])).returns(String) }

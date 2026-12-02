@@ -25,7 +25,7 @@ module ModerationApi
             }
           }
         )
-        # The campaign signals of the message: off_purpose (the message is in a group that does not fit the purpose of the campaign), sender_missing, sender_similar, sender_mismatch (the sender name), url_not_declared, url_mismatch (the links). They are also the labels of the `campaign` policy in `policies`.
+        # The campaign signals of the message: off_purpose (the message is in a group that does not fit the registered description of the campaign), sender_missing, sender_similar, sender_mismatch (the sender name), url_not_declared, url_mismatch (the links). They are also the labels of the `campaign` policy in `policies`.
         field(
           :signals,
           Crystalline::Array.new(Models::Operations::Signal),

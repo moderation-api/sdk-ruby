@@ -1,0 +1,68 @@
+# typed: true
+# frozen_string_literal: true
+
+class ModerationApi::Models::Operations::UpdateCampaignRequestBody
+  extend ::Crystalline::MetadataFields::ClassMethods
+end
+
+class ModerationApi::Models::Operations::UpdateCampaignRequestBody
+  def use_cases
+  end
+
+  def use_cases=(str_)
+  end
+
+  def registered_brand_names
+  end
+
+  def registered_brand_names=(str_)
+  end
+
+  def websites
+  end
+
+  def websites=(str_)
+  end
+
+  def sample_messages
+  end
+
+  def sample_messages=(str_)
+  end
+
+  def declared
+  end
+
+  def declared=(str_)
+  end
+
+  def brand_id
+  end
+
+  def brand_id=(str_)
+  end
+
+  def account_id
+  end
+
+  def account_id=(str_)
+  end
+
+  def sub_account_id
+  end
+
+  def sub_account_id=(str_)
+  end
+
+  def name
+  end
+
+  def name=(str_)
+  end
+
+  def description
+  end
+
+  def description=(str_)
+  end
+end

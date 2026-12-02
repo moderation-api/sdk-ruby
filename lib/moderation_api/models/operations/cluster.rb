@@ -25,7 +25,7 @@ module ModerationApi
             }
           }
         )
-        # The group does not fit the purpose of the campaign, as registered or learned.
+        # The group does not fit the registered description of the campaign. Always false when the campaign has no registered description.
         field(
           :off_purpose,
           Crystalline::Boolean.new,

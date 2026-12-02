@@ -80,7 +80,7 @@ module ModerationApi
           Crystalline::Nilable.new(Crystalline::Hash.new(Symbol, ::Object)),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("metadata")}}
         )
-        # The messaging campaign (10DLC) that sends this message. Requires the campaign add-on.
+        # The messaging campaign (10DLC) that sends this message. Requires the campaign add-on. Create the campaign with `POST /campaigns` first, so its messages are checked against its registration from the first message.
         field(
           :campaign,
           Crystalline::Nilable.new(Models::Operations::CampaignRequest),

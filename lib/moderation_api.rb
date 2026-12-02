@@ -24,6 +24,8 @@ module ModerationApi
   autoload :Guidelines, "moderation_api/guidelines"
   autoload :Wordlists, "moderation_api/wordlists"
   autoload :Rules, "moderation_api/rules"
+  autoload :Campaigns, "moderation_api/campaigns"
+  autoload :Brands, "moderation_api/brands"
 
   module Models
     autoload :Components, "moderation_api/models/components"

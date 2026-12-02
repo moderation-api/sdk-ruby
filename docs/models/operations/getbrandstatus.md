@@ -1,0 +1,22 @@
+# GetBrandStatus
+
+Whether the brand is blocked.
+
+## Example Usage
+
+```ruby
+require "moderation_api"
+
+value = GetBrandStatus::ENABLED
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = GetBrandStatus.deserialize("custom_value")
+```
+
+
+## Values
+
+| Name      | Value     |
+| --------- | --------- |
+| `ENABLED` | enabled   |
+| `BLOCKED` | blocked   |

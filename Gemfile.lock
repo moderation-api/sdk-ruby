@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    moderation_api (3.6.0)
+    moderation_api (3.7.0)
       faraday
       faraday-multipart
       faraday-retry

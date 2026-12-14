@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: a78f35a2-6d8d-4b9f-8962-89b8103f2924
 management:
-  docChecksum: b621bd9bf0d8c7d55fec284e3c0b253e
+  docChecksum: d15dc023c109c33b522f16c2e2df8454
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 3.7.0
-  configChecksum: 56eb7d8c4293dd2d89d705b85710553f
+  releaseVersion: 3.8.0
+  configChecksum: f0c4b417638293b19e183ad6657ab30a
   repoURL: https://github.com/moderation-api/sdk-ruby
   installationURL: https://github.com/moderation-api/sdk-ruby
   published: true
@@ -38,7 +38,7 @@ trackedFiles:
   Gemfile:
     last_write_checksum: sha1:8c1b6fa9505f61abd0fb6741f8094e9655a55495
   Gemfile.lock:
-    last_write_checksum: sha1:f65136a02aa68615283a088f7bb85290729160d9
+    last_write_checksum: sha1:d51063516195b62b590143e8a066b898694be84c
   Rakefile:
     last_write_checksum: sha1:c572639efdae8c7b24141ee5c02d8f009e101ed8
   USAGE.md:
@@ -502,7 +502,7 @@ trackedFiles:
   docs/models/operations/flaggingmode.md:
     last_write_checksum: sha1:3733a02c68813acfa9c645a3675867473b079129
   docs/models/operations/flagratespike.md:
-    last_write_checksum: sha1:b7bcd90d947b8fa3b263c05b434ef87ddfb69459
+    last_write_checksum: sha1:9c7ffe1d4f2f4426ad1c49aeb8536587eac27faf
   docs/models/operations/gambling.md:
     last_write_checksum: sha1:ebc6c39238132eae65e501f2cb48aa64c3e4c7b8
   docs/models/operations/getaccountrequest.md:
@@ -580,7 +580,7 @@ trackedFiles:
   docs/models/operations/getanalyticssummaryresponse.md:
     last_write_checksum: sha1:1d46f987fe56459f9ef4d648eeaa70c9aa3f8b98
   docs/models/operations/getanalyticssummaryresponsebody.md:
-    last_write_checksum: sha1:ccdcbcedba84b5331c9c310a0605320c3e845c50
+    last_write_checksum: sha1:437f5e063613bf13967b8ff7d627ded57abfcd05
   docs/models/operations/getanalyticsvolumesqueryparamrange.md:
     last_write_checksum: sha1:a86a3675a50ba612f8d19d7f8e973d6791cd13ea
   docs/models/operations/getanalyticsvolumesrangeresponse.md:
@@ -2164,7 +2164,7 @@ trackedFiles:
   lib/moderation_api/models/operations/flaggingmode.rbi:
     last_write_checksum: sha1:13c5d6fefbadfbe0cba84bb9f97cd507ca2a215b
   lib/moderation_api/models/operations/flagratespike.rb:
-    last_write_checksum: sha1:2bc0b82800107ceb9998eb221a8a93c34aeb59fe
+    last_write_checksum: sha1:5b94fa76f525e0680df9f7ae47fd649cf2aa9868
   lib/moderation_api/models/operations/flagratespike.rbi:
     last_write_checksum: sha1:e15cb56c239dc18cddb63d5ce89beabc5178a747
   lib/moderation_api/models/operations/gambling.rb:
@@ -2320,7 +2320,7 @@ trackedFiles:
   lib/moderation_api/models/operations/getanalyticssummary_response.rbi:
     last_write_checksum: sha1:955e4be131c284760319ef3b2529e84dcae6d36f
   lib/moderation_api/models/operations/getanalyticssummary_responsebody.rb:
-    last_write_checksum: sha1:d627c86a3b71ef35b0b9ba4ec083543f7e865b43
+    last_write_checksum: sha1:a8d6539c1fd17cb9a354fabeb973c19a67b466f1
   lib/moderation_api/models/operations/getanalyticssummary_responsebody.rbi:
     last_write_checksum: sha1:046939d098b2d5ac45440a558a96a33df3a4343a
   lib/moderation_api/models/operations/getanalyticsvolumes_queryparam_range.rb:
@@ -3486,7 +3486,7 @@ trackedFiles:
   lib/moderation_api/sdk_hooks/types.rb:
     last_write_checksum: sha1:4c965332c50ba795946cf8df50a6202e89db0a45
   lib/moderation_api/sdkconfiguration.rb:
-    last_write_checksum: sha1:89cec6698f87314baba332df50f5a1a5d53c916d
+    last_write_checksum: sha1:76a00866933a7ef56c72b195b9b4444b9df5c498
   lib/moderation_api/sdkconfiguration.rbi:
     last_write_checksum: sha1:0ff7c53716ae2b6668c84ad4f83b9a8697482c33
   lib/moderation_api/utils/forms.rb:
@@ -3516,7 +3516,7 @@ trackedFiles:
   lib/moderation_api/words.rb:
     last_write_checksum: sha1:1caff3b1db9983d6cd6d76e0f90d47a39e376842
   moderation_api.gemspec:
-    last_write_checksum: sha1:6a983c6fc93edbf89ecb0d2c847b50c1988dca9a
+    last_write_checksum: sha1:b2f47ef29f333661c3626e669eb25811d95fa7e7
   sorbet/config:
     last_write_checksum: sha1:d02b32628dad70edc5929a9b9801d5e2dca15d40
   sorbet/rbi/annotations/.gitattributes:

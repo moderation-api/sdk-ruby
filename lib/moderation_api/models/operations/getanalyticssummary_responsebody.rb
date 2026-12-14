@@ -50,7 +50,7 @@ module ModerationApi
           Crystalline::Nilable.new(::String),
           {'format_json': {'letter_case': ::ModerationApi::Utils.field_name("channelId"), required: true}}
         )
-        # Set when the flag rate of the last 2 days is at least 2 times the rate of the 30 days before, with at least 50 flagged requests. Null when there is no spike. Always for the full project: the range and channel do not change it.
+        # Set when today or yesterday flagged far more than usual: a flag rate far outside the last 28 days, at least 2 times the usual flagged count for that weekday, and at least 50 flagged requests. Today is checked first. Null when there is no spike. Always for the full project: the range and channel do not change it.
         field(
           :flag_rate_spike,
           Crystalline::Nilable.new(Models::Operations::FlagRateSpike),

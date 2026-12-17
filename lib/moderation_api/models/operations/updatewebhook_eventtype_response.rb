@@ -30,6 +30,8 @@ module ModerationApi
           CAMPAIGN_CLUSTER_REJECTED = new("CAMPAIGN_CLUSTER_REJECTED")
           CAMPAIGN_NEW_BRAND_NAME = new("CAMPAIGN_NEW_BRAND_NAME")
           CAMPAIGN_NEW_WEBSITE = new("CAMPAIGN_NEW_WEBSITE")
+          CONTENT_REJECTED = new("CONTENT_REJECTED")
+          CONTENT_ALLOWED = new("CONTENT_ALLOWED")
         end
 
         open!
